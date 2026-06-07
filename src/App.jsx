@@ -6,23 +6,23 @@ export default function App() {
   return (
     <div className="app">
       <nav className="navbar">
-        <h2>Sabor Local</h2>
+        <h2>Clínica Vital</h2>
         <div>
-          <a href="#menu">Menú</a>
-          <a href="#galeria">Galería</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#doctor">Especialista</a>
           <a href="#ubicacion">Ubicación</a>
-          <a href={whatsapp} target="_blank">Pedir</a>
+          <a href={whatsapp} target="_blank">Agendar</a>
         </div>
       </nav>
 
       <header className="hero">
         <div className="hero-content">
-          <span>Promos disponibles hoy</span>
-          <h1>Comida deliciosa, rápida y hecha con cariño</h1>
-          <p>Platillos frescos, porciones generosas y servicio para llevar.</p>
+          <span>Atención profesional y humana</span>
+          <h1>Cuida tu salud con especialistas de confianza</h1>
+          <p>Consultas médicas, seguimiento personalizado y atención clara para ti y tu familia.</p>
           <div className="hero-buttons">
-            <a href={whatsapp} target="_blank">Pedir por WhatsApp</a>
-            <a href="#menu" className="secondary">Ver menú</a>
+            <a href={whatsapp} target="_blank">Agendar cita</a>
+            <a href="#servicios" className="secondary">Ver servicios</a>
           </div>
         </div>
       </header>
@@ -30,11 +30,11 @@ export default function App() {
       <section className="info">
         <div className="card">
           <h3>📍 Ubicación</h3>
-          <p>Agrega aquí la dirección del negocio</p>
+          <p>Agrega aquí la dirección del consultorio</p>
         </div>
         <div className="card">
           <h3>🕒 Horario</h3>
-          <p>Lunes a domingo · 12:00 PM - 10:00 PM</p>
+          <p>Lunes a viernes · 9:00 AM - 7:00 PM</p>
         </div>
         <div className="card">
           <h3>📞 Contacto</h3>
@@ -42,60 +42,47 @@ export default function App() {
         </div>
       </section>
 
-      <section className="menu" id="menu">
-        <p className="section-label">Menú</p>
-        <h2>Lo favorito de la casa</h2>
+      <section className="services" id="servicios">
+        <p className="section-label">Servicios</p>
+        <h2>Atención para cada etapa de tu salud</h2>
 
-        <div className="menu-grid">
-          <FoodCard
-            img="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop"
-            title="Hamburguesa BBQ"
-            desc="Carne jugosa, queso, tocino, papas y bebida."
-            price="$149"
-          />
-          <FoodCard
-            img="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=800&auto=format&fit=crop"
-            title="Tacos Especiales"
-            desc="Orden de tacos con salsa de la casa."
-            price="$99"
-          />
-          <FoodCard
-            img="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=800&auto=format&fit=crop"
-            title="Combo Familiar"
-            desc="Ideal para compartir entre 3 o 4 personas."
-            price="$299"
-          />
+        <div className="service-grid">
+          <Service title="Consulta general" text="Valoración médica inicial y orientación profesional." />
+          <Service title="Control y seguimiento" text="Monitoreo de síntomas, evolución y tratamiento." />
+          <Service title="Certificados médicos" text="Documentos médicos para escuela, trabajo o deporte." />
+          <Service title="Atención familiar" text="Servicio cercano para niños, jóvenes y adultos." />
         </div>
       </section>
 
-      <section className="gallery" id="galeria">
-        <p className="section-label">Galería</p>
-        <h2>Nuestros platillos</h2>
-
-        <div className="gallery-grid">
-          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=800&auto=format&fit=crop" />
-          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=800&auto=format&fit=crop" />
-          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=800&auto=format&fit=crop" />
-          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" />
+      <section className="doctor" id="doctor">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=1000&auto=format&fit=crop" />
+        <div>
+          <p className="section-label">Especialista</p>
+          <h2>Dra. Mariana López</h2>
+          <p>
+            Atención médica con enfoque humano, explicación clara y seguimiento responsable.
+            Cambia este texto por la especialidad, experiencia y cédula profesional.
+          </p>
+          <a href={whatsapp} target="_blank">Solicitar consulta</a>
         </div>
       </section>
 
       <section className="reviews">
         <p className="section-label">Opiniones</p>
-        <h2>Clientes felices</h2>
+        <h2>Pacientes satisfechos</h2>
 
         <div className="review-grid">
-          <Review text="Excelente sabor y muy buena atención." name="Juan Pérez" />
-          <Review text="La mejor hamburguesa de la zona." name="María López" />
-          <Review text="Rápido, rico y buen precio." name="Carlos Medina" />
+          <Review text="Excelente atención, explicó todo con mucha claridad." name="Paciente verificado" />
+          <Review text="Muy profesional y puntual. Me sentí en confianza." name="Paciente verificado" />
+          <Review text="El consultorio está limpio y la atención fue excelente." name="Paciente verificado" />
         </div>
       </section>
 
       <section className="location" id="ubicacion">
         <div>
           <p className="section-label">Ubicación</p>
-          <h2>Ven a visitarnos</h2>
-          <p>Estamos listos para atenderte o preparar tu pedido para llevar.</p>
+          <h2>Visítanos</h2>
+          <p>Agenda tu cita y acude al consultorio en el horario disponible.</p>
           <a href="https://maps.google.com" target="_blank">Abrir en Google Maps</a>
         </div>
 
@@ -107,33 +94,27 @@ export default function App() {
       </section>
 
       <section className="cta">
-        <h2>¿Se te antojó?</h2>
-        <p>Haz tu pedido por WhatsApp y lo preparamos para ti.</p>
-        <a href={whatsapp} target="_blank">Ordenar ahora</a>
+        <h2>Agenda tu consulta hoy</h2>
+        <p>Escríbenos por WhatsApp para confirmar disponibilidad.</p>
+        <a href={whatsapp} target="_blank">Agendar por WhatsApp</a>
       </section>
 
       <footer>
-        <h3>Sabor Local</h3>
-        <p>Comida deliciosa, rápida y hecha con cariño.</p>
-        <p>© 2026 Sabor Local. Todos los derechos reservados.</p>
+        <h3>Clínica Vital</h3>
+        <p>Atención médica profesional y cercana.</p>
+        <p>© 2026 Clínica Vital. Todos los derechos reservados.</p>
       </footer>
 
-      <a className="whatsapp" href={whatsapp} target="_blank">
-        💬
-      </a>
+      <a className="whatsapp" href={whatsapp} target="_blank">💬</a>
     </div>
   );
 }
 
-function FoodCard({ img, title, desc, price }) {
+function Service({ title, text }) {
   return (
-    <div className="food-card">
-      <img src={img} />
-      <div>
-        <h3>{title}</h3>
-        <p>{desc}</p>
-        <span>{price}</span>
-      </div>
+    <div className="service-card">
+      <h3>{title}</h3>
+      <p>{text}</p>
     </div>
   );
 }
